@@ -38,31 +38,36 @@
     "id": "Q006",
     "question": "What does MAS Notice 124 require regarding product information disclosure?",
     "difficulty": "factual",
-    "annotation": "llm"
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS Notice 124, relevant section on product disclosure"
   },
   {
     "id": "Q007",
     "question": "What are the requirements for outsourcing material business activities under MAS Outsourcing Guidelines?",
     "difficulty": "factual",
-    "annotation": "llm"
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS Outsourcing Guidelines, relevant section"
   },
   {
     "id": "Q008",
     "question": "What cyber hygiene measures does MAS Notice 655 mandate for multi-factor authentication?",
     "difficulty": "factual",
-    "annotation": "llm"
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS Notice 655, MFA requirements section"
   },
   {
     "id": "Q009",
     "question": "Under MAS TRM, what are the requirements for access control to critical systems?",
     "difficulty": "factual",
-    "annotation": "llm"
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS TRM Guidelines, access control section"
   },
   {
     "id": "Q010",
     "question": "What are the environmental risk disclosure requirements under MAS Guidelines on Environmental Risk Management for Insurers?",
     "difficulty": "factual",
-    "annotation": "llm"
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS Environmental Risk Management Guidelines for Insurers"
   },
   {
     "id": "Q011",
