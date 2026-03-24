@@ -1,0 +1,307 @@
+[
+  {
+    "id": "Q001",
+    "question": "What is the minimum frequency for penetration testing under MAS TRM Guidelines?",
+    "difficulty": "factual",
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS Technology Risk Management Guidelines, relevant section"
+  },
+  {
+    "id": "Q002",
+    "question": "What does MAS Notice 655 require regarding patch management for internet-facing systems?",
+    "difficulty": "factual",
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS Notice 655, relevant section"
+  },
+  {
+    "id": "Q003",
+    "question": "What are the recovery time objective (RTO) requirements under MAS Business Continuity Management guidelines?",
+    "difficulty": "factual",
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS BCM Guidelines, relevant section"
+  },
+  {
+    "id": "Q004",
+    "question": "What are the key principles of the MAS AI Governance Framework?",
+    "difficulty": "factual",
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS FEAT AI Governance Framework 2nd Ed"
+  },
+  {
+    "id": "Q005",
+    "question": "Under MAS Guidelines on Fair Dealing, what are the five fair dealing outcomes that financial institutions must achieve?",
+    "difficulty": "factual",
+    "annotation": "human",
+    "ground_truth": "FILL IN AFTER READING: MAS Guidelines on Fair Dealing, relevant section"
+  },
+  {
+    "id": "Q006",
+    "question": "What does MAS Notice 124 require regarding product information disclosure?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q007",
+    "question": "What are the requirements for outsourcing material business activities under MAS Outsourcing Guidelines?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q008",
+    "question": "What cyber hygiene measures does MAS Notice 655 mandate for multi-factor authentication?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q009",
+    "question": "Under MAS TRM, what are the requirements for access control to critical systems?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q010",
+    "question": "What are the environmental risk disclosure requirements under MAS Guidelines on Environmental Risk Management for Insurers?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q011",
+    "question": "What risk management requirements apply when using third-party AI models under MAS guidelines?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q012",
+    "question": "What does MAS require regarding data governance for digital payment token services?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q013",
+    "question": "Under MAS TRM, what are the requirements for software development security practices?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q014",
+    "question": "What are the capital adequacy requirements for market risk under MAS Notice 637?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q015",
+    "question": "What does the MAS Regulatory Sandbox require of applicants regarding innovation criteria?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q016",
+    "question": "What does MAS require regarding customer data protection and the use of customer information in AI systems?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q017",
+    "question": "What are the incident reporting timelines for cyber security incidents under MAS TRM?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q018",
+    "question": "Under MAS AML guidelines, what customer due diligence measures are required for higher-risk customers?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q019",
+    "question": "What are the MAS requirements for board-level oversight of technology risk?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q020",
+    "question": "What documentation is required under MAS Notice 124A when recommending investment products?",
+    "difficulty": "factual",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q021",
+    "question": "How do MAS TRM and MAS BCM guidelines overlap on recovery time objectives for critical systems?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q022",
+    "question": "What do MAS Notice 655 and MAS TRM both require regarding vulnerability management?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q023",
+    "question": "How does the MAS AI Governance Framework treat model explainability compared to MAS TRM requirements for system documentation?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q024",
+    "question": "What do both MAS Outsourcing Guidelines and MAS TRM require regarding third-party vendor risk assessment?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q025",
+    "question": "How do MAS AML requirements for customer due diligence relate to MAS Fair Dealing obligations?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q026",
+    "question": "What common requirements appear in both MAS Notice 655 and MAS TRM regarding network security?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q027",
+    "question": "How do MAS BCM and MAS TRM guidelines differ in their treatment of cloud services?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q028",
+    "question": "What consistent themes appear across MAS Fair Dealing and MAS Notice 124 regarding product suitability?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q029",
+    "question": "How do MAS Environmental Risk Management guidelines and MAS TRM approach scenario analysis differently?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q030",
+    "question": "What do MAS Notice 637 and MAS Risk Management Practices guidelines say about stress testing requirements?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q031",
+    "question": "How do MAS and MAS TRM differ from a general outsourcing vs technology outsourcing perspective?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q032",
+    "question": "What audit and review requirements appear in both MAS TRM and MAS Outsourcing Guidelines?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q033",
+    "question": "How does MAS approach regulatory sandbox eligibility differently from its standard licensing requirements?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q034",
+    "question": "What data-related obligations appear in both MAS DPT guidelines and MAS AML requirements?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q035",
+    "question": "How do MAS capital adequacy requirements under Notice 637 relate to the risk management practices guidelines?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q036",
+    "question": "What board and management accountability requirements appear consistently across multiple MAS guidelines?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q037",
+    "question": "How do MAS AI Governance principles on fairness relate to MAS Fair Dealing obligations for financial products?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q038",
+    "question": "What do MAS BCM and MAS Outsourcing Guidelines both require when a critical service provider fails?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q039",
+    "question": "How does MAS crypto risk guidance relate to MAS AML requirements for digital payment token service providers?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q040",
+    "question": "What common cybersecurity themes run through MAS Notice 655, MAS TRM, and MAS BCM?",
+    "difficulty": "comparative",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q041",
+    "question": "An insurer wants to deploy a third-party LLM for underwriting decisions in Singapore. What regulatory considerations apply?",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q042",
+    "question": "A Singapore fintech is migrating its core banking system to a public cloud provider. What MAS regulatory requirements must it satisfy?",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q043",
+    "question": "A bank wants to apply for MAS Regulatory Sandbox approval for an AI-driven credit scoring model. What requirements must it address?",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q044",
+    "question": "A financial institution suffered a ransomware attack affecting customer data. What MAS obligations are triggered and in what sequence?",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q045",
+    "question": "An insurance company wants to use customer transaction data to personalise product recommendations. What MAS requirements apply?",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q046",
+    "question": "A regulated entity wants to outsource its AML screening to a third-party vendor. What overlapping MAS requirements apply?",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q047",
+    "question": "What MAS requirements must a digital bank satisfy before launching a new investment product to retail customers?",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q048",
+    "question": "A financial institution's board wants to understand its total regulatory obligations for operational resilience. Summarise the key MAS requirements.",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q049",
+    "question": "What must a Singapore-licensed insurer demonstrate regarding climate risk if it has significant real estate investment exposure?",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  },
+  {
+    "id": "Q050",
+    "question": "A fintech applying for a MAS licence wants to offer crypto custody services. What regulatory framework applies and what requirements must it meet?",
+    "difficulty": "synthesis",
+    "annotation": "llm"
+  }
+]

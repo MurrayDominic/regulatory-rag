@@ -1,0 +1,32 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Raw PDFs (too large for git — download with scripts/download_corpus.py)
+data/raw/
+
+# Vector store (rebuilt from corpus on first run)
+data/chroma_db/
+data/bm25_index/
+
+# HuggingFace model cache (cross-encoder/ms-marco-MiniLM-L-6-v2)
+.cache/
+
+# Eval outputs (generated, not source-controlled)
+eval_results.csv
+eval_results/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/

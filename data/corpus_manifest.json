@@ -1,0 +1,122 @@
+[
+  {
+    "doc_id": "MAS_Notice_655",
+    "doc_title": "MAS Notice 655 — Cyber Hygiene (Insurance)",
+    "regulator": "MAS",
+    "year": 2022,
+    "url": "https://www.mas.gov.sg/regulation/notices/notice-655",
+    "filename": "MAS_Notice_655_Cyber_Hygiene.pdf"
+  },
+  {
+    "doc_id": "MAS_TRM_2021",
+    "doc_title": "MAS Technology Risk Management Guidelines",
+    "regulator": "MAS",
+    "year": 2021,
+    "url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+    "filename": "MAS_TRM_Guidelines_2021.pdf"
+  },
+  {
+    "doc_id": "MAS_AI_Governance_2Ed",
+    "doc_title": "MAS Fairness, Ethics, Accountability and Transparency (FEAT) — AI Governance Framework 2nd Ed",
+    "regulator": "MAS",
+    "year": 2020,
+    "url": "https://www.mas.gov.sg/publications/monographs-or-information-paper/2020/feat-principles-updated",
+    "filename": "MAS_AI_Governance_Framework_2Ed.pdf"
+  },
+  {
+    "doc_id": "MAS_Notice_124",
+    "doc_title": "MAS Notice 124 — Business Conduct Requirements",
+    "regulator": "MAS",
+    "year": 2018,
+    "url": "https://www.mas.gov.sg/regulation/notices/notice-124",
+    "filename": "MAS_Notice_124_Business_Conduct.pdf"
+  },
+  {
+    "doc_id": "MAS_Fair_Dealing",
+    "doc_title": "MAS Guidelines on Fair Dealing",
+    "regulator": "MAS",
+    "year": 2013,
+    "url": "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-fair-dealing",
+    "filename": "MAS_Guidelines_Fair_Dealing.pdf"
+  },
+  {
+    "doc_id": "MAS_Risk_Management",
+    "doc_title": "MAS Guidelines on Risk Management Practices",
+    "regulator": "MAS",
+    "year": 2013,
+    "url": "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-risk-management-practices",
+    "filename": "MAS_Risk_Management_Practices.pdf"
+  },
+  {
+    "doc_id": "MAS_AML",
+    "doc_title": "MAS Notice on Prevention of Money Laundering",
+    "regulator": "MAS",
+    "year": 2021,
+    "url": "https://www.mas.gov.sg/regulation/notices/notice-626",
+    "filename": "MAS_Notice_626_AML.pdf"
+  },
+  {
+    "doc_id": "MAS_Outsourcing",
+    "doc_title": "MAS Guidelines on Outsourcing",
+    "regulator": "MAS",
+    "year": 2016,
+    "url": "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-outsourcing",
+    "filename": "MAS_Outsourcing_Guidelines.pdf"
+  },
+  {
+    "doc_id": "MAS_BCM",
+    "doc_title": "MAS Business Continuity Management Guidelines",
+    "regulator": "MAS",
+    "year": 2003,
+    "url": "https://www.mas.gov.sg/regulation/guidelines/business-continuity-management-guidelines",
+    "filename": "MAS_BCM_Guidelines.pdf"
+  },
+  {
+    "doc_id": "MAS_EnvRisk",
+    "doc_title": "MAS Guidelines on Environmental Risk Management (Insurers)",
+    "regulator": "MAS",
+    "year": 2022,
+    "url": "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-environmental-risk-management-for-insurers",
+    "filename": "MAS_Environmental_Risk_Insurers.pdf"
+  },
+  {
+    "doc_id": "MAS_Notice_637",
+    "doc_title": "MAS Notice 637 — Capital Adequacy Requirements (Banking)",
+    "regulator": "MAS",
+    "year": 2019,
+    "url": "https://www.mas.gov.sg/regulation/notices/notice-637",
+    "filename": "MAS_Notice_637_Capital_Adequacy.pdf"
+  },
+  {
+    "doc_id": "MAS_Notice_124A",
+    "doc_title": "MAS Notice 124A — Recommendations on Investment Products",
+    "regulator": "MAS",
+    "year": 2010,
+    "url": "https://www.mas.gov.sg/regulation/notices/notice-124a",
+    "filename": "MAS_Notice_124A.pdf"
+  },
+  {
+    "doc_id": "MAS_Sandbox",
+    "doc_title": "MAS Regulatory Sandbox Framework",
+    "regulator": "MAS",
+    "year": 2020,
+    "url": "https://www.mas.gov.sg/development/fintech/regulatory-sandbox",
+    "filename": "MAS_Regulatory_Sandbox.pdf"
+  },
+  {
+    "doc_id": "MAS_DPT",
+    "doc_title": "MAS Digital Payment Token Services — AML/CFT Requirements",
+    "regulator": "MAS",
+    "year": 2021,
+    "url": "https://www.mas.gov.sg/regulation/notices/notice-pso-n02",
+    "filename": "MAS_DPT_AML_Requirements.pdf"
+  },
+  {
+    "doc_id": "MAS_Crypto_Risk",
+    "doc_title": "MAS Guidance on Cryptoasset Risk",
+    "regulator": "MAS",
+    "year": 2022,
+    "url": "https://www.mas.gov.sg/regulation/guidelines",
+    "filename": "MAS_Crypto_Risk_Guidance.pdf"
+  }
+]
