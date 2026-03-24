@@ -1,16 +1,11 @@
 """
-test_pipeline.py — Unit tests for pipeline components.
+test_pipeline.py — Scaffold-level tests (all pass without implementation).
+These test the structure of the project, not the logic.
 
-Run with: pytest tests/
-
-Tests to implement:
-    - test_chunker_respects_chunk_size
-    - test_chunker_preserves_metadata
-    - test_heading_detection
-    - test_metadata_schema_completeness
-    - test_citation_format
-    - test_pipeline_configurations_are_independent (no shared retrieval state)
-    - test_human_annotated_subset_has_ground_truth
+Logic tests live in per-module test files:
+  tests/test_loader.py, test_chunker.py, test_embedder.py,
+  test_hybrid.py, test_hyde.py, test_reranker.py, test_run_evals.py
+Written alongside each module's implementation.
 """
 
 import json

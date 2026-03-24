@@ -1,26 +1,33 @@
-# Core RAG orchestration
-llama-index-core>=0.10.0
+# Core RAG orchestration (LlamaIndex modular packages — 0.10+ architecture)
+llama-index-core>=0.10.0,<0.12.0
 llama-index-retrievers-bm25>=0.1.0
 
+# LlamaIndex integrations (required separately in modular 0.10+ architecture)
+llama-index-vector-stores-chroma>=0.1.0     # ChromaDB <-> LlamaIndex bridge
+llama-index-embeddings-openai>=0.1.0        # text-embedding-3-small
+llama-index-llms-anthropic>=0.1.0           # Claude via LlamaIndex (for HyDE + generation)
+llama-index-postprocessor-sentence-transformer-rerank>=0.1.0  # SentenceTransformerRerank
+
 # Vector store
-chromadb>=0.5.0
+chromadb>=0.5.0,<0.6.0
 
 # PDF parsing (preserves heading structure and page numbers)
 pymupdf>=1.24.0
 
-# Embeddings
+# Embeddings (OpenAI SDK — used directly for text-embedding-3-small)
 openai>=1.0.0
 
-# Generation + evaluation LLM
+# Generation + HyDE LLM
 anthropic>=0.30.0
 
 # Local cross-encoder reranking (no paid API required)
-# Downloads cross-encoder/ms-marco-MiniLM-L-6-v2 on first use (~400MB)
+# Downloads cross-encoder/ms-marco-MiniLM-L-6-v2 on first use (~400MB, cached)
+# CPU inference: ~100-300ms per reranking call
 sentence-transformers>=3.0.0
-llama-index-postprocessor-flag-embedding-reranker>=0.1.0
 
-# Evaluation
-ragas>=0.1.0
+# Evaluation — PINNED to 0.1.21 (API changed incompatibly in 0.2+)
+# Do not upgrade without testing: evaluate(dataset=..., metrics=[...]) is 0.1 syntax
+ragas==0.1.21
 datasets>=2.0.0
 
 # Demo UI
@@ -29,6 +36,7 @@ streamlit>=1.35.0
 # Visualisation
 matplotlib>=3.8.0
 pandas>=2.0.0
+seaborn>=0.13.0
 
 # Utilities
 python-dotenv>=1.0.0
